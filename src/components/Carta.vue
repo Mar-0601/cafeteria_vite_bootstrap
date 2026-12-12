@@ -66,7 +66,7 @@ const productosFiltrados = computed(() => {
   <section id="carta" class="container py-5">
 
     <div class="text-center mb-5">
-      <h2>Nuestra carta</h2>
+      <h2 class="titulo-seccion">Nuestra carta</h2>
       <p>Una selección de nuestros favoritos.</p>
     </div>
 

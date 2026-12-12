@@ -3,7 +3,7 @@
   <section id="horario" class="container py-5">
 
     <div class="text-center mb-4">
-      <h2>Nuestro horario</h2>
+      <h2 class="titulo-seccion">Nuestro horario</h2>
       <p>Te esperamos para disfrutar de un buen café.</p>
     </div>
 
